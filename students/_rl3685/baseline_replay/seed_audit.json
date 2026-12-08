@@ -1,0 +1,136 @@
+{
+  "scope": "Linked full research workspace, archived project ZIPs, and latest compact project. Counts include copies.",
+  "archive_scan": {
+    "scanned": {
+      "json": 24234,
+      "csv": 118,
+      "npz": 24311
+    },
+    "matching_seed_ids_81_through_89": [
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        81
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        82
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        83
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        84
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        85
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        86
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        87
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        88
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        89
+      ]
+    ]
+  },
+  "replacement_scan": {
+    "scanned": {
+      "text": 524,
+      "json": 24234,
+      "csv": 118,
+      "npz": 24311
+    },
+    "matching_seed_ids_81_through_89": [
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        81
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        82
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        83
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        84
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        85
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        86
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        87
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        88
+      ],
+      [
+        "NeuralBandit_Complete_Project.zip",
+        "NeuralBandit_Complete_Project.zip/neuralbandit-drift/results/study/selection_stress.csv#seed",
+        89
+      ]
+    ],
+    "candidate_seed_ids": [
+      83001,
+      83002,
+      83003,
+      83004,
+      83005,
+      83006,
+      83007,
+      83008
+    ],
+    "candidate_matches": []
+  },
+  "stress_test": {
+    "logged_labels": [
+      0,
+      99
+    ],
+    "actual_rng": "default_rng(70000+seed)",
+    "modes": [
+      "audit",
+      "selected"
+    ],
+    "rounds": 4000,
+    "algorithm": "TwoWindow change detector with frozen synthetic predictions"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/rchelwng/neuralbandit-plus",
+  "commit": "60dfd1e15b7098a232b9fc84bb1cbd6a550d0cc4",
+  "algorithm_tree": "4f20a0acd2c8e2cc62ad38f2307d2ab1d30d45c6",
+  "configurations_tree": "a1aa705494734f9dcc2d18793de18848aef8dd5f",
+  "prepared_data_sha256": "c60233749c658b732d660a00e6b4941985d8df736d7563543380b09cb68287e0",
+  "raw_data_sha256": "89a975c2457cd48e824238ae43c5a3cb762e42c4b4078d9b44a4514055105f6d",
+  "python": "Python 3.11.1",
+  "platform": "Microsoft Windows NT 10.0.19045.0",
+  "archive_license": "CC BY 4.0 (UCI Covertype)"
+}

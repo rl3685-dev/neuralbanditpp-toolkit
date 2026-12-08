@@ -1,0 +1,4 @@
+condition,points,mean_absolute_gap
+stationary,8,29559.79490501057
+cyclic,8,42671.42763157986
+both,16,36115.611268295215

@@ -1,0 +1,11 @@
+{
+  "upstream": "60dfd1e15b7098a232b9fc84bb1cbd6a550d0cc4",
+  "reproduction": {"seeds": [0,1,2], "rounds": 2500000, "period": 500000, "policies": ["random","banditron","linucb","lints","nb2","nb3"]},
+  "evaluation": {"seeds":[71,72,73,74,75,76,77,78],"rounds":1000000,"period":500000,"conditions":["stationary","cyclic","swap"],"policies":["nb2","offset"],"extra_cyclic_control":"nb2_exp3s","alpha":0.000001},
+  "mapping": {"states":7,"initial":"identity","switch_probability":0.00001,"likelihood_power":0.35,"clip":[0.02,0.98],"decision":"highest prior weight, then play the rotated Wong NB2 arm","updates":"one observed reward"},
+  "primary": "Total additional correct decisions, offset NB2 minus Wong NB2, in one million rounds with one cyclic shift. Aggregate paired differences by seed. Report mean, marginal Student t interval and two-sided sign-flip p over all 256 signs.",
+  "secondary": "Stationary stream, swap of classes 0 and 1 at 500000, cyclic comparison to Wong EXP3.S with alpha=1/T, and first 10000 post-change accuracy. All descriptive.",
+  "memory_transfer": {"rounds":9000,"period":3000,"seeds":[71,72,73,74,75,76,77,78],"methods":["Wong NB2","Memory-NB-H4 frozen Study B winner"],"scope":"separate short-horizon comparison on the same rows and changing labels"},
+  "metrics": {"paper_proxy_reference":0.93,"wong_reported_reference_rounded":0.8597,"block":1000,"tail":100000},
+  "choices":"One fixed extension with no development search. Benchmark-specific cyclic ordering supplied as an inductive assumption; no learner access to current label, shift time or actual permutation. All seeds and outcomes included."
+}

@@ -1,0 +1,47 @@
+{
+  "methods": [
+    "random",
+    "banditron",
+    "linucb",
+    "cts",
+    "nb2",
+    "nb3"
+  ],
+  "scenarios": [
+    "stationary",
+    "cyclic"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rounds": 2500000,
+  "drift_period": 500000,
+  "record_every": 1000,
+  "reference_accuracy": 0.93,
+  "reference_commit": "60dfd1e15b7098a232b9fc84bb1cbd6a550d0cc4",
+  "prepared_data_sha256": "c60233749c658b732d660a00e6b4941985d8df736d7563543380b09cb68287e0",
+  "policy_seed": "7919*seed+17",
+  "row_order_seed": "1000003+seed",
+  "gamma": 0.005,
+  "gamma_model": 0.1,
+  "propensity": "per model",
+  "ips_clip": 100,
+  "hidden_widths": [
+    1,
+    5,
+    25,
+    50,
+    100
+  ],
+  "learning_rates": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "trainable_bias": true,
+  "banditron_exploration": 0.02,
+  "linucb_alpha": 3.0,
+  "cts_scale": 1.0
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Confirmatory test of long-window H4 on fresh seeds",
+  "frozen_on": "2026-11-28",
+  "frozen_before_any_fresh_seed_run": true,
+  "seeds": [83001, 83002, 83003, 83004, 83005, 83006, 83007, 83008],
+  "seed_note": "Codex seed audit found no prior use of 83001-83008. Seeds 71-78 (evaluation), 81 (check), 82-89 (synthetic detector test) are excluded.",
+  "rounds": 1000000,
+  "change_round": 500000,
+  "block": 1000,
+  "conditions": ["stationary", "cyclic", "swap"],
+  "stream": "default_rng(1_000_003 + seed): row permutation, then start row",
+  "methods": {
+    "h4long": "h4_followup/run.py long: windows [1000, 10000, 100000, full], loss_rate 0.005, rebuild every max(500, window); policy seed = seed",
+    "h4": "h4_followup/run.py orig: windows [64, 256, full], loss_rate 0.05 (paper H4 settings, h4_fast implementation); policy seed = seed",
+    "nb2": "baseline_replay/replay_baselines.py (Wong nbplus 60dfd1e, unmodified); policy seed 7919*seed+17",
+    "nb3": "baseline_replay/replay_baselines.py, nb3_followup.simulate; policy seed 7919*seed+17",
+    "aligned": "baseline_replay/replay_baselines.py, run_nb2 adaptive=True, switch_probability 1e-5, power 0.35; policy seed 7919*seed+17"
+  },
+  "frozen_h4long_settings_unchanged_from_exploratory_run": true,
+  "primary": {
+    "metric": "whole-run accuracy (%), rounds 0-999,999",
+    "contrast": "h4long minus baseline, paired by seed",
+    "baselines": ["h4", "nb2", "nb3", "aligned"],
+    "family": "4 baselines x 3 conditions = 12 contrasts",
+    "interval": "two-sided paired Student t, 95% family-wise via Bonferroni(12)",
+    "confirmed_if": "lower interval bound > 0 for that contrast; each contrast judged separately, all 12 reported"
+  },
+  "secondary_descriptive": [
+    "last 100k rounds accuracy, same 12 contrasts, Bonferroni(12)",
+    "first 10k rounds after the change and second-half accuracy, means only",
+    "wins out of 8 seeds for every contrast"
+  ],
+  "rules": [
+    "All 8 seeds and all conditions are reported; no seed is dropped or replaced.",
+    "A crashed run is rerun with the same seed and settings.",
+    "Analysis is h4_followup/confirm_analyze.py exactly as frozen here (its SHA-256 is in confirmatory_protocol.sha256).",
+    "Results are reported alongside the original prespecified H4 analysis, not instead of it."
+  ]
+}

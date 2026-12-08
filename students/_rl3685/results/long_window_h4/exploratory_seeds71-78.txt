@@ -1,0 +1,53 @@
+seeds: [71, 72, 73, 74, 75, 76, 77, 78]
+
+== whole accuracy (%), mean over seeds ==
+condition          nb2       nb3   aligned        h4    h4long
+stationary       69.68     68.74     69.50     70.40     70.74
+cyclic           67.20     66.64     69.47     67.66     70.27
+swap             68.20     67.65     62.01     67.46     70.57
+
+== first10k_after accuracy (%), mean over seeds ==
+condition          nb2       nb3   aligned        h4    h4long
+stationary       70.87     69.80     70.58     70.87     71.21
+cyclic           35.14     39.86     70.19     59.75     57.83
+swap             45.00     50.01     47.28     63.90     65.22
+
+== second_half accuracy (%), mean over seeds ==
+condition          nb2       nb3   aligned        h4    h4long
+stationary       70.95     70.22     71.05     70.51     70.85
+cyclic           65.99     66.03     71.00     65.03     69.91
+swap             68.00     68.04     56.07     64.63     70.51
+
+== last100k accuracy (%), mean over seeds ==
+condition          nb2       nb3   aligned        h4    h4long
+stationary       71.41     70.82     71.76     70.53     70.86
+cyclic           70.19     68.72     71.74     66.42     70.56
+swap             70.39     69.84     58.41     67.10     70.74
+
+== whole: new H4 minus baseline, pp, Bonferroni(6) 95% t interval, wins/8 ==
+stationary  vs nb2       +1.06 [ +0.62,  +1.50]  wins 8
+stationary  vs nb3       +2.00 [ +0.66,  +3.35]  wins 8
+stationary  vs h4        +0.34 [ +0.28,  +0.39]  wins 8
+stationary  vs aligned   +1.25 [ +0.87,  +1.62]  wins 8
+cyclic      vs nb2       +3.08 [ +1.98,  +4.18]  wins 8
+cyclic      vs nb3       +3.63 [ +2.78,  +4.49]  wins 8
+cyclic      vs h4        +2.61 [ +2.51,  +2.71]  wins 8
+cyclic      vs aligned   +0.80 [ +0.45,  +1.16]  wins 8
+swap        vs nb2       +2.37 [ +1.82,  +2.92]  wins 8
+swap        vs nb3       +2.92 [ +1.94,  +3.90]  wins 8
+swap        vs h4        +3.11 [ +3.03,  +3.18]  wins 8
+swap        vs aligned   +8.57 [ +5.78, +11.35]  wins 8
+
+== last100k: new H4 minus baseline, pp, Bonferroni(6) 95% t interval, wins/8 ==
+stationary  vs nb2       -0.55 [ -1.23,  +0.13]  wins 2
+stationary  vs nb3       +0.04 [ -1.63,  +1.71]  wins 4
+stationary  vs h4        +0.34 [ +0.26,  +0.41]  wins 8
+stationary  vs aligned   -0.90 [ -1.95,  +0.15]  wins 0
+cyclic      vs nb2       +0.36 [ -0.31,  +1.04]  wins 6
+cyclic      vs nb3       +1.84 [ +0.32,  +3.35]  wins 8
+cyclic      vs h4        +4.14 [ +3.92,  +4.36]  wins 8
+cyclic      vs aligned   -1.18 [ -2.26,  -0.10]  wins 0
+swap        vs nb2       +0.35 [ -0.48,  +1.17]  wins 6
+swap        vs nb3       +0.90 [ -0.53,  +2.32]  wins 6
+swap        vs h4        +3.64 [ +3.48,  +3.80]  wins 8
+swap        vs aligned  +12.33 [ +3.30, +21.36]  wins 8

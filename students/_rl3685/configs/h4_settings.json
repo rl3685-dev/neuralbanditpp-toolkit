@@ -1,0 +1,124 @@
+{
+  "rounds": 9000,
+  "seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010,
+    21011,
+    21012,
+    21013,
+    21014,
+    21015,
+    21016,
+    21017,
+    21018,
+    21019,
+    21020
+  ],
+  "datasets": {
+    "synthetic": [
+      "stationary",
+      "abrupt",
+      "gradual",
+      "local",
+      "covariate"
+    ],
+    "covtype": [
+      "stationary",
+      "cyclic",
+      "gradual",
+      "local"
+    ]
+  },
+  "methods": [
+    "current",
+    "linear",
+    "proposed",
+    "no_prior"
+  ],
+  "widths": [
+    8,
+    8,
+    32,
+    32
+  ],
+  "rates": [
+    0.01,
+    0.05,
+    0.01,
+    0.05
+  ],
+  "exploration": 0.2,
+  "model_exploration": 0.1,
+  "warmup": 1000,
+  "window": 16,
+  "margin": 0.08,
+  "z": 2.5,
+  "alarm_discount": 0.1,
+  "discount": 0.999,
+  "boost": 0.2,
+  "boost_decay": 500,
+  "ucb_alpha": 0.5,
+  "reset_period": 2000,
+  "feature_width": 16,
+  "memory_windows": [
+    64,
+    256,
+    null
+  ],
+  "ridge": 1.0,
+  "single_window": 256,
+  "memory_alpha": 0.2,
+  "memory_epsilon": 0.02,
+  "loss_rate": 0.05,
+  "temperature": 0.03,
+  "method_configs": {
+    "current": {
+      "implementation": "memory",
+      "parameters": {
+        "memory_alpha": 0.2,
+        "temperature": 0.01
+      }
+    },
+    "linear": {
+      "implementation": "memory_linear",
+      "parameters": {
+        "memory_alpha": 0.1,
+        "temperature": 0.03
+      }
+    },
+    "proposed": {
+      "implementation": "memory_prior",
+      "parameters": {
+        "memory_alpha": 0.2,
+        "temperature": 0.01
+      }
+    },
+    "no_prior": {
+      "implementation": "memory_prior",
+      "parameters": {
+        "memory_alpha": 0.2,
+        "temperature": 0.01,
+        "history_prior": 1.0
+      }
+    }
+  },
+  "normalizers": {
+    "synthetic/stationary": 491.42426851572617,
+    "synthetic/abrupt": 1932.971769150596,
+    "synthetic/gradual": 1879.5897538334277,
+    "synthetic/local": 887.8613236224937,
+    "synthetic/covariate": 464.1190121874021,
+    "covtype/stationary": 3108.5,
+    "covtype/cyclic": 4698.5,
+    "covtype/gradual": 3977.661666666667,
+    "covtype/local": 2712.3999999999996
+  }
+}
